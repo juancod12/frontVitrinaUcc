@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] { display: none !important; }
+
+html {
+    scroll-behavior: smooth;
+}
+
+.scroll-mt-20 {
+    scroll-margin-top: 5rem;
+}
+
+.custom-scrollbar::-webkit-scrollbar { width: 4px; }
+.custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: #E2E8F0; border-radius: 10px; }
+
+.user-sidebar-link {
+    display: flex; align-items: center; gap: 12px; padding: 10px 16px;
+    border-radius: 12px; font-size: 14px; font-weight: 500;
+    color: #4b5563; transition: all 0.2s;
+    border: 1.5px solid transparent;
+}
+.user-sidebar-link:hover { background: #f0f9ff; color: #0284c7; border-color: #bae6fd; }
+.user-sidebar-link.active { background: linear-gradient(135deg, #0ea5e9, #0284c7); color: white; box-shadow: 0 4px 14px rgba(2,132,199,0.3); }
+.user-sidebar-link .icon { width: 36px; height: 36px; border-radius: 8px; display:flex; align-items:center; justify-content:center; flex-shrink: 0; background: rgba(255,255,255,0.2); }
+.user-sidebar-link:not(.active) .icon { background: #e0f2fe; }
